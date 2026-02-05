@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+    Node Definition File
+    Defines the intersection center point and edge endpoints
+    This creates a 4-way intersection at coordinates (0,0)
+    with incoming/outgoing roads extending 200m in each direction
+    
+    INDIAN ROAD SYSTEM: LEFT-HAND TRAFFIC
+    ======================================
+    Vehicles drive on the LEFT side of the road (like India, UK, Japan, Australia)
+-->
+<nodes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <!-- Center intersection with traffic light - LEFT-HAND TRAFFIC -->
+    <node id="center" x="0.0" y="0.0" type="traffic_light"/>
+    
+    <!-- Edge endpoints (200m from center in each direction) -->
+    <node id="N" x="0.0" y="200.0" type="priority"/>
+    <node id="S" x="0.0" y="-200.0" type="priority"/>
+    <node id="E" x="200.0" y="0.0" type="priority"/>
+    <node id="W" x="-200.0" y="0.0" type="priority"/>
+</nodes>

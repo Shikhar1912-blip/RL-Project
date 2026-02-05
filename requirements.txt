@@ -1,0 +1,8 @@
+# Traffic Signal Control with Reinforcement Learning
+# Required Python packages
+
+# SUMO TraCI - Python interface to SUMO simulator
+traci==1.20.0
+
+# Core scientific computing
+numpy>=1.21.0

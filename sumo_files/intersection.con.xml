@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+    Connection Definition File
+    Defines allowed turns at the intersection
+    Vehicles can go straight or turn (no U-turns)
+-->
+<connections xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/connections_file.xsd">
+    <!-- From North: can go South, East, or West -->
+    <connection from="N_in" to="S_out"/>
+    <connection from="N_in" to="E_out"/>
+    <connection from="N_in" to="W_out"/>
+    
+    <!-- From South: can go North, East, or West -->
+    <connection from="S_in" to="N_out"/>
+    <connection from="S_in" to="E_out"/>
+    <connection from="S_in" to="W_out"/>
+    
+    <!-- From East: can go West, North, or South -->
+    <connection from="E_in" to="W_out"/>
+    <connection from="E_in" to="N_out"/>
+    <connection from="E_in" to="S_out"/>
+    
+    <!-- From West: can go East, North, or South -->
+    <connection from="W_in" to="E_out"/>
+    <connection from="W_in" to="N_out"/>
+    <connection from="W_in" to="S_out"/>
+</connections>

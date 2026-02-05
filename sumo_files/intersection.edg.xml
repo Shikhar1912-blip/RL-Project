@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+    Edge Definition File
+    Defines incoming and outgoing roads for each direction (N, S, E, W)
+    Each direction has:
+    - One incoming edge (2 lanes)
+    - One outgoing edge (2 lanes)
+    Speed limit: 13.89 m/s (≈ 50 km/h)
+-->
+<edges xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/edges_file.xsd">
+    <!-- North -->
+    <edge id="N_in" from="N" to="center" numLanes="2" speed="13.89"/>
+    <edge id="N_out" from="center" to="N" numLanes="2" speed="13.89"/>
+    
+    <!-- South -->
+    <edge id="S_in" from="S" to="center" numLanes="2" speed="13.89"/>
+    <edge id="S_out" from="center" to="S" numLanes="2" speed="13.89"/>
+    
+    <!-- East -->
+    <edge id="E_in" from="E" to="center" numLanes="2" speed="13.89"/>
+    <edge id="E_out" from="center" to="E" numLanes="2" speed="13.89"/>
+    
+    <!-- West -->
+    <edge id="W_in" from="W" to="center" numLanes="2" speed="13.89"/>
+    <edge id="W_out" from="center" to="W" numLanes="2" speed="13.89"/>
+</edges>
